@@ -6,6 +6,7 @@
 <title>تقویم آتیله</title>
 <link rel="stylesheet" href="css/app.css">
 <link rel="stylesheet" href="css/nav.css">
+<link rel="stylesheet" href="css/customers.css">
 </head>
 <body>
 <header>
@@ -26,6 +27,13 @@
     <button id="todayBtn" class="primary">امروز</button>
   </section>
 
+  <section id="page-customers" hidden>
+    <h2 class="ptitle">مشتریان</h2>
+    <input id="q" type="search" placeholder="جست‌وجوی نام یا شماره تلفن...">
+    <button id="addCustomer" class="primary">＋ مشتری جدید</button>
+    <div id="customerList"></div>
+  </section>
+
   <section id="page-other" hidden>
     <div class="empty">
       <div id="otherIcon" class="big"></div>
@@ -44,6 +52,25 @@
   </div>
 </div>
 
+<div id="formSheet" hidden>
+  <div class="sheet-box">
+    <div class="sheet-title" id="formTitle">مشتری جدید</div>
+    <label>نام و نام خانوادگی مشتری *<input id="f_name"></label>
+    <label>شمارهٔ موبایل مشتری *<input id="f_phone" type="tel" inputmode="tel"></label>
+    <label>نام رزروکننده<input id="f_booker"></label>
+    <label>شمارهٔ موبایل رزروکننده<input id="f_bphone" type="tel" inputmode="tel"></label>
+    <label>شمارهٔ تماس دوم (اختیاری)<input id="f_phone2" type="tel" inputmode="tel"></label>
+    <label>توضیحات<textarea id="f_notes" rows="3"></textarea></label>
+    <div id="formError"></div>
+    <div class="row">
+      <button id="saveCustomer" class="primary">ذخیره</button>
+      <button id="cancelForm" class="ghost">انصراف</button>
+    </div>
+  </div>
+</div>
+
+<div id="toast" hidden></div>
+
 <nav id="tabs">
   <button data-go="dashboard"><span>🏠</span>داشبورد</button>
   <button data-go="calendar"><span>📅</span>تقویم</button>
@@ -54,6 +81,8 @@
 
 <script src="js/jalali.js"></script>
 <script src="js/app.js"></script>
+<script src="js/db.js"></script>
+<script src="js/customers.js"></script>
 <script src="js/nav.js"></script>
 </body>
 </html>
