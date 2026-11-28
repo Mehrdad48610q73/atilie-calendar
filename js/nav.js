@@ -8,18 +8,20 @@ const MENU=[
 ['settings','تنظیمات','⚙️']];
 
 const el=id=>document.getElementById(id);
+const PAGES={calendar:'page-calendar',customers:'page-customers'};
 let current='calendar';
 
 function go(id){
   current=id;
   const item=MENU.find(m=>m[0]===id);
-  const isCal=id==='calendar';
-  el('page-calendar').hidden=!isCal;
-  el('page-other').hidden=isCal;
-  if(!isCal){
+  ['page-calendar','page-customers','page-other'].forEach(p=>el(p).hidden=true);
+  const pageId=PAGES[id]||'page-other';
+  el(pageId).hidden=false;
+  if(pageId==='page-other'){
     el('otherTitle').textContent=item[1];
     el('otherIcon').textContent=item[2];
   }
+  if(id==='customers') renderCustomers();
   el('sheet').hidden=true;
   document.querySelectorAll('#tabs [data-go]').forEach(b=>
     b.classList.toggle('on',b.dataset.go===id));
