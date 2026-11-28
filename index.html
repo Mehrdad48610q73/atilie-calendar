@@ -5,25 +5,55 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>تقویم آتیله</title>
 <link rel="stylesheet" href="css/app.css">
+<link rel="stylesheet" href="css/nav.css">
 </head>
 <body>
 <header>
   <div class="brand">تقویم آتیله <small>ATILIE CALENDAR</small></div>
 </header>
+
 <main>
-  <div class="bar">
-    <button id="next" aria-label="ماه بعد">›</button>
-    <div class="titles">
-      <h2 id="title"></h2>
-      <div id="sub"></div>
+  <section id="page-calendar">
+    <div class="bar">
+      <button id="next" aria-label="ماه بعد">›</button>
+      <div class="titles">
+        <h2 id="title"></h2>
+        <div id="sub"></div>
+      </div>
+      <button id="prev" aria-label="ماه قبل">‹</button>
     </div>
-    <button id="prev" aria-label="ماه قبل">‹</button>
-  </div>
-  <div id="grid"></div>
-  <button id="todayBtn" class="primary">امروز</button>
+    <div id="grid"></div>
+    <button id="todayBtn" class="primary">امروز</button>
+  </section>
+
+  <section id="page-other" hidden>
+    <div class="empty">
+      <div id="otherIcon" class="big"></div>
+      <h2 id="otherTitle"></h2>
+      <p>این بخش در قدم‌های بعدی ساخته می‌شود.</p>
+    </div>
+  </section>
 </main>
+
 <footer>Designed &amp; developed by Mehrdadbayrami</footer>
+
+<div id="sheet" hidden>
+  <div class="sheet-box">
+    <div class="sheet-title">منوی اصلی</div>
+    <div id="menuList"></div>
+  </div>
+</div>
+
+<nav id="tabs">
+  <button data-go="dashboard"><span>🏠</span>داشبورد</button>
+  <button data-go="calendar"><span>📅</span>تقویم</button>
+  <button data-go="booking" class="add"><span>＋</span></button>
+  <button data-go="customers"><span>👥</span>مشتریان</button>
+  <button id="moreBtn"><span>☰</span>بیشتر</button>
+</nav>
+
 <script src="js/jalali.js"></script>
 <script src="js/app.js"></script>
+<script src="js/nav.js"></script>
 </body>
 </html>
