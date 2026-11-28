@@ -1,0 +1,42 @@
+.hero{border-radius:28px;padding:20px;color:#fff;
+background:linear-gradient(to left,#4D52B4,#4E9CE8);
+box-shadow:0 10px 24px rgba(77,82,180,.3)}
+.pill{display:inline-block;background:rgba(255,255,255,.2);
+padding:8px 14px;border-radius:20px;font-size:13px}
+.hero h2{margin:14px 0 8px;font-size:22px;line-height:1.5}
+.hero .en{font-size:24px;letter-spacing:.5px;direction:ltr;display:inline-block}
+.hero p{margin:0 0 16px;font-size:14px;line-height:1.9;opacity:.95}
+.hero-btns{display:flex;gap:10px}
+.hbtn{flex:1;padding:14px;border:0;border-radius:18px;font:inherit;
+font-size:15px;font-weight:bold}
+.hbtn.white{background:#fff;color:#4D52B4}
+.hbtn.glass{background:rgba(255,255,255,.22);color:#fff}
+
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:16px}
+.card{background:#fff;border-radius:24px;padding:16px;
+box-shadow:0 2px 10px rgba(30,40,90,.05)}
+.ic{width:44px;height:44px;border-radius:14px;display:flex;
+align-items:center;justify-content:center;font-size:22px;background:#EEF0FB}
+.ic.blue{background:#E6F1FC}.ic.teal{background:#E3F7F3}
+.ic.green{background:#E1EDD4}.ic.red{background:#FBE0E2}
+.ic.gold{background:#FFF1D6}.ic.purple{background:#EEF0FB}
+.card .n{font-size:30px;font-weight:bold;color:#1c2038;margin:10px 0 2px}
+.card .l{font-size:14px;color:#6b708a}
+
+.wide{display:flex;align-items:center;gap:14px;background:#fff;
+border-radius:22px;padding:14px;margin-top:12px;
+box-shadow:0 2px 10px rgba(30,40,90,.05)}
+.wide .n{font-size:24px;font-weight:bold;color:#1c2038}
+.wide .l{font-size:14px;color:#6b708a}
+.wide.ok{background:#E9F3DF}
+.wide.danger{background:#FDECEC}
+.wide .n small{font-size:12px;font-weight:normal;color:#6b708a}
+
+.sec{background:#fff;border-radius:26px;padding:16px;margin-top:16px;
+box-shadow:0 2px 10px rgba(30,40,90,.05)}
+.sec-head{display:flex;align-items:center;gap:12px;margin-bottom:12px}
+.sec-head .t{flex:1;font-weight:bold;font-size:17px;color:#1c2038}
+.sec-head a{font-size:13px;color:#4D52B4;font-weight:bold;
+background:none;border:0;font-family:inherit}
+.sec-empty{background:#F6F7FB;border-radius:16px;padding:16px;
+text-align:center;color:#8a90a8;font-size:14px}
